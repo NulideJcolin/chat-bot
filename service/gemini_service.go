@@ -121,7 +121,7 @@ func (g *GeminiService) Ask(question string) (string, error) {
 	}
 	defer resp.Body.Close()
 
-	// 读取响应
+	// 读
 	body, err := io.ReadAll(resp.Body)
 	if err != nil {
 		return "", fmt.Errorf("读取响应失败: %v", err)
