@@ -1,0 +1,19 @@
+# QARobot 配置文件示例
+# 复制此文件为 config.yaml 并填入你的配置
+
+# 服务器配置
+server:
+  port: 8080  # 服务器端口
+
+# Gemini AI 配置
+gemini:
+  api_key: "your-gemini-api-key-here"  # 你的 Gemini API Key
+  model: "gemini-pro"  # 可选模型：gemini-pro, gemini-1.5-pro, gemini-1.5-flash
+  enabled: true  # 是否启用 Gemini AI
+
+# 获取 Gemini API Key：
+# 1. 访问 https://makersuite.google.com/app/apikey
+# 2. 使用 Google 账号登录
+# 3. 点击 "Create API Key" 创建密钥
+# 4. 复制密钥并粘贴到上面的 api_key 字段
+
